@@ -92,7 +92,6 @@ body {
 .recipe {
   background-color: var(--white);
   align-items: center;
-  margin-bottom: var(--spacing-lg);
 }
 
 .recipe__content {
